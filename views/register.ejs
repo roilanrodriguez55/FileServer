@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Register - File Sharing</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="auth-container">
+    <div class="auth-box">
+      <h1>File Sharing Platform</h1>
+      <h2>Register</h2>
+      
+      <% if (error) { %>
+        <div class="error-message"><%= error %></div>
+      <% } %>
+
+      <form method="post" action="/register" class="auth-form">
+        <div class="form-group">
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" required autofocus minlength="3">
+        </div>
+        
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" required minlength="4">
+        </div>
+
+        <button type="submit" class="auth-button">Register</button>
+      </form>
+
+      <div class="auth-links">
+        <p>Already have an account? <a href="/login">Login here</a></p>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
+

@@ -1,0 +1,6 @@
+node_modules/
+package-lock.json
+Share/
+Record/
+run/
+id_rsa
